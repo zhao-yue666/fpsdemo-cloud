@@ -1,0 +1,13 @@
+{
+  "name": "fpsdemo-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FPS Demo 云端账号 + 好友/房间/对战服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
