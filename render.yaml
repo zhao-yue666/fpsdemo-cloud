@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: fpsdemo-cloud
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: FPS_KEY
+        value: 7GJGHW37
+      - key: NODE_VERSION
+        value: 20.11.1
